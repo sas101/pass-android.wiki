@@ -1,10 +1,8 @@
-pass-android
-------------
+## pass-android
 
 Android password manager app compatible with [pass](http://www.zx2c4.com/projects/password-store/), the standard unix password manager.
 
-Core Features
--------------
+## Core Features
 
 1. Secure Copy & Paste
 
@@ -18,7 +16,7 @@ Core Features
 
     Full compatibility with pass and the gnupg toolchain.
 
-1. [Import & Update passwords](import_and_update_passwords) (#5)
+1. [Import & Update passwords](import_and_update_passwords) - #5
 
     One-way push of passwords from computer to device.
 
@@ -34,8 +32,7 @@ Core Features
 
     Pleasant to the eye. Easily extensible. Hackable.
 
-Secondary Features
-------------------
+## Secondary Features
 
 1. Secure Password Storage
 
@@ -49,8 +46,8 @@ Secondary Features
 
     Include PRNG fixes.
 
-Feature Wishlist
-----------------
+## Feature Wishlist
+
 Maybe one day support:
 
 1. Searching for a password
