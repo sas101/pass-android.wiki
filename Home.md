@@ -4,7 +4,7 @@ Android password manager app compatible with [pass](http://www.zx2c4.com/project
 
 ## Core Features
 
-1. Secure Copy & Paste
+1. [Secure Copy & Paste](secure_copy_paste) - [#2](//github.com/ssimroth/pass-android/issues/2)
 
     Control the Clipboard (i.e. clear after 45 seconds). Don't let unauthorized apps access the password you want to copy & paste.
 
@@ -12,11 +12,11 @@ Android password manager app compatible with [pass](http://www.zx2c4.com/project
 
     Recursively browse the directories with passwords. Allow to copy or show.
 
-1. Use GnuPG
+1. [Use GnuPG](gnupg) - [#4](//github.com/ssimroth/pass-android/issues/4)
 
     Full compatibility with pass and the gnupg toolchain.
 
-1. [Import & Update passwords](import_and_update_passwords) - #5
+1. [Import & Update passwords](import_and_update_passwords) - [#5](//github.com/ssimroth/pass-android/issues/5)
 
     One-way push of passwords from computer to device.
 
@@ -24,7 +24,7 @@ Android password manager app compatible with [pass](http://www.zx2c4.com/project
 
     Don't leak anything. But don't make the mobile life too uncomfortable.
 
-1. Be Configurable
+1. Configurable
 
     Preferences. Let the user decide. As much as possible.
 
@@ -34,11 +34,11 @@ Android password manager app compatible with [pass](http://www.zx2c4.com/project
 
 ## Secondary Features
 
-1. Secure Password Storage
+1. [Secure Password Storage](secure_password_storage) - [#1](//github.com/ssimroth/pass-android/issues/1)
 
     Encrypted container for passwords to hide even their file names.
 
-1. Built-in keyboard for passphrase entry
+1. [Built-in keyboard for passphrase entry](custom_keyboard) - [#3](//github.com/ssimroth/pass-android/issues/3)
 
     Don't let other apps snoop the passphrase. Be paranoid.
 
