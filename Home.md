@@ -8,7 +8,7 @@ Android password manager app compatible with [pass](http://www.zx2c4.com/project
 
     Control the Clipboard (i.e. clear after 45 seconds). Don't let unauthorized apps access the password you want to copy & paste.
 
-1. Browse passwords to copy or show
+1. [Browse passwords](Browse passwords) to copy or show
 
     Recursively browse the directories with passwords. Allow to copy or show.
 
@@ -20,15 +20,15 @@ Android password manager app compatible with [pass](http://www.zx2c4.com/project
 
     One-way push of passwords from computer to device.
 
-1. Secure Passphrase & Password Cache
+1. [Secure Passphrase & Password Cache](Secure Passphrase & Password Cache)
 
     Don't leak anything. But don't make the mobile life too uncomfortable.
 
-1. Configurable
+1. [Configuration](Configuration)
 
     Preferences. Let the user decide. As much as possible.
 
-1. Modern UI and app architecture
+1. Modern UI and [App Architecture](App Architecture)
 
     Pleasant to the eye. Easily extensible. Hackable.
 
@@ -42,10 +42,6 @@ Android password manager app compatible with [pass](http://www.zx2c4.com/project
 
     Don't let other apps snoop the passphrase. Be paranoid.
 
-1. Improve security
-
-    Include PRNG fixes.
-
 ## Feature Wishlist
 
 Maybe one day support:
@@ -55,4 +51,4 @@ Maybe one day support:
 1. Creation of passwords
 1. Real 2-way sync (with conflict handling / merging)
 1. Security tips, like "Did you know..." you can improve your ~/.gnupg/gpg.conf settings? i.e. improve hashing algorithms used, see bettercrypto.org
-
+1. Improve security by including PRNG fixes.
