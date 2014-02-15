@@ -1,3 +1,6 @@
+pass android
+============
+
 Android password manager app compatible with [pass](http://www.zx2c4.com/projects/password-store/), the standard unix password manager.
 
 Core Features
