@@ -18,7 +18,7 @@ Core Features
 
     Full compatibility with pass and the gnupg toolchain.
 
-1. Import & Update passwords
+1. [Import & Update passwords](import_and_update_passwords) (#5)
 
     One-way push of passwords from computer to device.
 
