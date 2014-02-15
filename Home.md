@@ -51,4 +51,4 @@ Maybe one day support:
 1. Creation of passwords
 1. Real 2-way sync (with conflict handling / merging)
 1. Security tips, like "Did you know..." you can improve your ~/.gnupg/gpg.conf settings? i.e. improve hashing algorithms used, see bettercrypto.org
-1. Improve security by including PRNG fixes.
+1. Improve security by including PRNG fixes.  [Some SecureRandom Thoughts](http://android-developers.blogspot.de/2013/08/some-securerandom-thoughts.html).
