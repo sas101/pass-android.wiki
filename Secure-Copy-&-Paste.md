@@ -4,3 +4,7 @@
 * and control access via [Binder.getCallingUid()](http://developer.android.com/reference/android/os/Binder.html#getCallingUid%28%29)
 * then ask the user, if he really wants to paste the current password into this application
 * see also [this discussion](https://groups.google.com/forum/.!topic/android-security-discuss/gl9pxKjH6yE)
+
+#### TODO: Write Demo/Test Apps for Secure Copy & Paste via ContentProvider
+* Copy App with ContentProvider and Access Control
+* Paste App can be anything, but should be a simple app that explores the Clipboard
