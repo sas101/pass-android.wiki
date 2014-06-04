@@ -11,6 +11,7 @@ But *which gnupg* ?
     * under heavy development
     * is exactly what we need on mobile
     * Q: can the GNUPGHOME/app_home directory be linked to our secure vault?
+    * [adventures](https://guardianproject.info/2012/03/15/adventures-in-porting-gnupg-2-1-x-to-android/)
 
 1. include own version of gnupg?
 
